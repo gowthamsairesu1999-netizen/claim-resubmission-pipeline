@@ -1,0 +1,34 @@
+[
+  {
+    "id": "B301",
+    "member": "P200",
+    "code": "99213",
+    "error_msg": "Incorrect provider type",
+    "date": "2025-07-02T00:00:00",
+    "status": "denied"
+  },
+  {
+    "id": "B302",
+    "member": "P201",
+    "code": "99214",
+    "error_msg": "Missing modifier",
+    "date": "2025-07-03T00:00:00",
+    "status": "denied"
+  },
+  {
+    "id": "B303",
+    "member": "P202",
+    "code": "99215",
+    "error_msg": null,
+    "date": "2025-07-04T00:00:00",
+    "status": "approved"
+  },
+  {
+    "id": "B304",
+    "member": null,
+    "code": "99401",
+    "error_msg": "incorrect procedure",
+    "date": "2025-07-01T00:00:00",
+    "status": "denied"
+  }
+]

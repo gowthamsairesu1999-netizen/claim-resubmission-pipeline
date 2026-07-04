@@ -1,0 +1,6 @@
+claim_id,patient_id,procedure_code,denial_reason,submitted_at,status
+A201,P100,99213,Missing modifier,2025-07-01,denied
+A202,P101,99214,Incorrect NPI,2025-07-05,denied
+A203,P102,99215,Authorization expired,2025-07-03,denied
+A204,P103,99381,,2025-07-10,approved
+A205,P104,99401,Prior auth required,2025-07-08,denied
