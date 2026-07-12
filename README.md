@@ -26,29 +26,6 @@ claim-resubmission-pipeline/
 │── README.md
 
 
----
-
-## ⚙️ Installation
-Clone the repository and set up your environment:
-
-```bash
-git clone https://github.com/iradukundairenee/claim-resubmission-pipeline
-cd claim-resubmission-pipeline
-
-# (optional but recommended)
-python3 -m venv venv
-source venv/bin/activate
-
-pip install -r requirements.txt
-
-
-▶️ Usage
-
-Run the pipeline with the included sample data:
-
-python3 claim_pipeline.py --use-sample --verbose
-
-
 ✅ Example output:
 
 
